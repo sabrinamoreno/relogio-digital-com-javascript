@@ -1,0 +1,43 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #000;
+  font-family: 'Courier New', monospace;
+  color: #fff;
+}
+
+.clock-container {
+  text-align: center;
+}
+
+#clock {
+  font-size: 4rem;
+  font-weight: bold;
+  color: #0ff; /* Neon azul */
+  text-shadow: 0 0 10px #0ff,
+               0 0 20px #0ff,
+               0 0 40px #0ff,
+               0 0 80px #0ff;
+  margin-bottom: 15px;
+}
+
+#date {
+  font-size: 1.5rem;
+  color: #f0f; /* Neon rosa */
+  text-shadow: 0 0 5px #f0f,
+               0 0 15px #f0f,
+               0 0 30px #f0f;
+}
+
+@media (max-width: 600px) {
+  #clock {
+    font-size: 2.5rem;
+  }
+
+  #date {
+    font-size: 1rem;
+  }
+}
